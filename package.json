@@ -30,7 +30,7 @@
   "homepage": "https://wwebjs.dev/",
   "dependencies": {
     "@pedroslopez/moduleraid": "^5.0.2",
-    "@wppconnect-team/wppconnect": "^1.41.1",
+    "@wppconnect-team/wppconnect": "^2.4.8",
     "crypto": "^1.0.1",
     "express": "^5.1.0",
     "fluent-ffmpeg": "2.1.2",
